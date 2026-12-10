@@ -1,18 +1,13 @@
 {
- "generated_at": "2026-12-09T11:30:42Z",
+ "generated_at": "2026-12-10T03:09:38Z",
  "source": "https://seismograph-weather.onrender.com/v1/weather",
  "reachable": true,
  "stale_after_hours": 30.0,
- "observations": 177,
+ "observations": 179,
  "models": [
   {
    "model_tuple": "google/gemini-3.5-flash-lite",
    "series": [
-    {
-     "t": "2026-11-10T19:46:52Z",
-     "rate": 0.957777777777778,
-     "age": 6.202354709722222
-    },
     {
      "t": "2026-11-11T06:29:26Z",
      "rate": 0.957777777777778,
@@ -207,40 +202,45 @@
      "t": "2026-12-09T11:30:42Z",
      "rate": 0.9809444444444443,
      "age": 8.8119603725
+    },
+    {
+     "t": "2026-12-10T03:09:38Z",
+     "rate": 0.9813888888888889,
+     "age": 8.087989898888889
     }
    ],
    "status": "STABLE",
-   "window_age_hours": 8.8119603725,
-   "json_success_rate": 0.9809444444444443,
-   "avg_output_length": 129.54627,
+   "window_age_hours": 8.087989898888889,
+   "json_success_rate": 0.9813888888888889,
+   "avg_output_length": 130.01881999999998,
    "sample_count": 10,
    "last_alert_timestamp": null,
-   "window_end": "2026-12-09T02:41:59.457667Z",
-   "history_points": 136,
+   "window_end": "2026-12-09T19:04:21.946028Z",
+   "history_points": 137,
    "baseline_required": 8,
    "cusum_h": 5.0,
    "calibrated": true,
-   "mu0": 0.980475,
-   "sigma0": 0.005259,
-   "z": 0.09,
+   "mu0": 0.980589,
+   "sigma0": 0.005253,
+   "z": 0.15,
    "cusum": 0.0,
    "cusum_pct": 0.0,
    "cusum_trace": [
     0.0,
     0.0,
-    0.0,
-    0.0129,
-    0.0257,
-    0.5245,
-    2.0691,
-    3.6138,
-    3.6055,
-    2.0127,
-    0.5044,
-    0.0,
+    0.0352,
+    0.0704,
+    0.5921,
+    2.1609,
+    3.7296,
+    3.7437,
+    2.1712,
+    0.6833,
     0.0,
     0.0,
-    0.034,
+    0.0,
+    0.0563,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -252,7 +252,7 @@
      "id": "reporting",
      "label": "Leg is reporting",
      "state": "yes",
-     "detail": "window age 8.8h vs 30h threshold"
+     "detail": "window age 8.1h vs 30h threshold"
     },
     {
      "id": "depth",
@@ -264,13 +264,13 @@
      "id": "band",
      "label": "JSON fidelity in band",
      "state": "yes",
-     "detail": "z = 0.09 sigma from baseline"
+     "detail": "z = 0.15 sigma from baseline"
     },
     {
      "id": "length",
      "label": "Output length reported",
      "state": "yes",
-     "detail": "129.5 tokens avg"
+     "detail": "130.0 tokens avg"
     },
     {
      "id": "cusum",
@@ -292,11 +292,6 @@
   {
    "model_tuple": "mistral/mistral-small-latest",
    "series": [
-    {
-     "t": "2026-09-15T21:24:06Z",
-     "rate": 0.9737222222222222,
-     "age": 1.1174883025
-    },
     {
      "t": "2026-09-16T11:39:37Z",
      "rate": 0.9687777777777778,
@@ -491,33 +486,38 @@
      "t": "2026-12-09T11:30:42Z",
      "rate": 0.9849444444444444,
      "age": 8.878591516944445
+    },
+    {
+     "t": "2026-12-10T03:09:38Z",
+     "rate": 0.9849444444444444,
+     "age": 8.185529916388889
     }
    ],
    "status": "STABLE",
-   "window_age_hours": 8.878591516944445,
+   "window_age_hours": 8.185529916388889,
    "json_success_rate": 0.9849444444444444,
-   "avg_output_length": 90.54641000000001,
+   "avg_output_length": 89.95500000000001,
    "sample_count": 10,
    "last_alert_timestamp": null,
-   "window_end": "2026-12-09T02:37:59.606238Z",
-   "history_points": 41,
+   "window_end": "2026-12-09T18:58:30.815607Z",
+   "history_points": 42,
    "baseline_required": 8,
    "cusum_h": 5.0,
    "calibrated": true,
-   "mu0": 0.986519,
-   "sigma0": 0.009184,
-   "z": -0.17,
+   "mu0": 0.987122,
+   "sigma0": 0.00862,
+   "z": -0.25,
    "cusum": 0.0,
    "cusum_pct": 0.0,
    "cusum_trace": [
-    0.9842,
-    1.9685,
-    2.9527,
-    3.822,
-    4.6369,
-    3.9212,
-    3.2055,
-    1.4857,
+    1.1512,
+    2.3023,
+    3.3311,
+    4.3018,
+    3.6419,
+    2.9821,
+    1.2524,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -536,7 +536,7 @@
      "id": "reporting",
      "label": "Leg is reporting",
      "state": "yes",
-     "detail": "window age 8.9h vs 30h threshold"
+     "detail": "window age 8.2h vs 30h threshold"
     },
     {
      "id": "depth",
@@ -548,13 +548,13 @@
      "id": "band",
      "label": "JSON fidelity in band",
      "state": "yes",
-     "detail": "z = -0.17 sigma from baseline"
+     "detail": "z = -0.25 sigma from baseline"
     },
     {
      "id": "length",
      "label": "Output length reported",
      "state": "yes",
-     "detail": "90.5 tokens avg"
+     "detail": "90.0 tokens avg"
     },
     {
      "id": "cusum",
