@@ -207,3 +207,4 @@
 {"t":"2026-12-20T12:24:38Z","model_tuple":"mistral/mistral-small-latest","status":"STABLE","json_success_rate":0.9621666666666666,"avg_output_length":89.04925,"window_age_hours":1.5624353066666665,"window_end":"2026-12-20T10:50:53.553198Z"}
 {"t":"2026-12-20T21:39:21Z","model_tuple":"google/gemini-3.5-flash-lite","status":"STABLE","json_success_rate":0.9571111111111111,"avg_output_length":126.35824,"window_age_hours":1.0003934261111112,"window_end":"2026-12-20T20:39:19.827125Z"}
 {"t":"2026-12-20T21:39:21Z","model_tuple":"mistral/mistral-small-latest","status":"STABLE","json_success_rate":0.9633888888888889,"avg_output_length":88.30336000000001,"window_age_hours":1.0705453533333333,"window_end":"2026-12-20T20:35:07.287872Z"}
+{"t":"2026-12-21T15:30:18Z","model_tuple":"mistral/mistral-small-latest","status":"STABLE","json_success_rate":0.967388888888889,"avg_output_length":88.10807,"window_age_hours":2.510115858055556,"window_end":"2026-12-21T12:59:42.425175Z"}
