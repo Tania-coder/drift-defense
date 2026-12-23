@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-23T13:54:06Z",
  "source": "https://seismograph-weather.onrender.com/v1/weather",
- "reachable": true,
+ "reachable": false,
  "stale_after_hours": 30.0,
  "observations": 218,
  "models": [
@@ -573,5 +573,7 @@
    "no_count": 0,
    "unknown_count": 0
   }
- ]
+ ],
+ "error": "HTTP Error 429: Too Many Requests",
+ "checked_at": "2026-12-23T23:00:32Z"
 }
