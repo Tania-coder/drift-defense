@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:59:10Z",
+ "generated_at": "2026-12-26T05:58:37Z",
  "source": "https://seismograph-weather.onrender.com/v1/weather",
  "reachable": true,
  "stale_after_hours": 30.0,
@@ -210,7 +210,7 @@
     }
    ],
    "status": "STABLE",
-   "window_age_hours": 0.9546709533333333,
+   "window_age_hours": 7.945323151944445,
    "json_success_rate": 0.9023888888888889,
    "avg_output_length": 132.83205999999998,
    "sample_count": 10,
@@ -252,7 +252,7 @@
      "id": "reporting",
      "label": "Leg is reporting",
      "state": "yes",
-     "detail": "window age 1.0h vs 30h threshold"
+     "detail": "window age 7.9h vs 30h threshold"
     },
     {
      "id": "depth",
@@ -494,7 +494,7 @@
     }
    ],
    "status": "STABLE",
-   "window_age_hours": 1.022787766111111,
+   "window_age_hours": 8.013439284166667,
    "json_success_rate": 0.9686666666666666,
    "avg_output_length": 89.29561999999999,
    "sample_count": 10,
@@ -536,7 +536,7 @@
      "id": "reporting",
      "label": "Leg is reporting",
      "state": "yes",
-     "detail": "window age 1.0h vs 30h threshold"
+     "detail": "window age 8.0h vs 30h threshold"
     },
     {
      "id": "depth",
